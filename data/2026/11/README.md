@@ -390,3 +390,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1024x768.jpg&rf=LaDigue_1024x768.jpg "捷克布拉格老城区与伏尔塔瓦河")
 [下载1080](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "捷克布拉格老城区与伏尔塔瓦河")
 [下载UHD](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg&rf=LaDigue_UHD.jpg "捷克布拉格老城区与伏尔塔瓦河")
+
+
+---
+### 2026 11月 29：掠过海面
+#### 俯瞰挪威特罗姆瑟的索马若伊大桥（© Roberto Moiola/Sysaworld/Getty Images）
+![掠过海面](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_800x480.jpg&rf=LaDigue_800x480.jpg "掠过海面")
+索马若伊大桥在路灯照耀下横跨狭窄的挪威海海峡，是通往同名渔岛的唯一公路。远远望去，白沙滩和碧绿海水或许会让你以为身处热带。但索马若伊岛位于北极圈以北，桥下流淌的是冰冷的海水。
+
+极光的淡绿色光芒来自受激的氧原子；氧原子发出的红光通常出现在大气层更高处。
+
+[下载480](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_800x480.jpg&rf=LaDigue_800x480.jpg "俯瞰挪威特罗姆瑟的索马若伊大桥")
+[下载720](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1024x768.jpg&rf=LaDigue_1024x768.jpg "俯瞰挪威特罗姆瑟的索马若伊大桥")
+[下载1080](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "俯瞰挪威特罗姆瑟的索马若伊大桥")
+[下载UHD](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg&rf=LaDigue_UHD.jpg "俯瞰挪威特罗姆瑟的索马若伊大桥")
