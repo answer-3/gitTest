@@ -404,3 +404,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1024x768.jpg&rf=LaDigue_1024x768.jpg "俯瞰挪威特罗姆瑟的索马若伊大桥")
 [下载1080](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "俯瞰挪威特罗姆瑟的索马若伊大桥")
 [下载UHD](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg&rf=LaDigue_UHD.jpg "俯瞰挪威特罗姆瑟的索马若伊大桥")
+
+
+---
+### 2026 11月 30：滑移中的斯凯岛
+#### 奎雷英，特罗特尼什半岛，斯凯岛，苏格兰（© Matt Anderson Photography/Getty Images）
+![滑移中的斯凯岛](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_800x480.jpg&rf=LaDigue_800x480.jpg "滑移中的斯凯岛")
+圣安德鲁日快乐！值此苏格兰节日，我们来欣赏斯凯岛上一片宛如异世的景观，它由古老的山体滑坡塑造。数百万年前，厚重的熔岩层覆盖在较软的黏土和岩石之上，随后逐渐向海边滑移，在斯凯岛最北端的特罗特尼什半岛留下陡坡、隐秘的高地和嶙峋的岩石。
+
+相传圣鲁尔将圣安德鲁的圣物从希腊带到苏格兰，并在如今圣安德鲁斯镇附近遭遇海难。
+
+[下载480](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_800x480.jpg&rf=LaDigue_800x480.jpg "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰")
+[下载720](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1024x768.jpg&rf=LaDigue_1024x768.jpg "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰")
+[下载1080](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰")
+[下载UHD](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg&rf=LaDigue_UHD.jpg "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰")
