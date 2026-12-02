@@ -12,3 +12,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1024x768.jpg&rf=LaDigue_1024x768.jpg "帝企鹅，毛德皇后地，南极洲")
 [下载1080](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "帝企鹅，毛德皇后地，南极洲")
 [下载UHD](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg&rf=LaDigue_UHD.jpg "帝企鹅，毛德皇后地，南极洲")
+
+
+---
+### 2026 12月 2：瓦莱塔的黎明
+#### 瓦莱塔历史名城，马耳他（© RudyBalasko/Getty Images）
+![瓦莱塔的黎明](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_800x480.jpg&rf=LaDigue_800x480.jpg "瓦莱塔的黎明")
+堡垒之城瓦莱塔高踞马耳他海岸，四周雄伟的城墙从地中海边拔地而起。
+
+尽管瓦莱塔地处多丘陵的半岛，16世纪的军事工程师仍为这座城市规划了整齐的网格状街道。
+
+[下载480](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_800x480.jpg&rf=LaDigue_800x480.jpg "瓦莱塔历史名城，马耳他")
+[下载720](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1024x768.jpg&rf=LaDigue_1024x768.jpg "瓦莱塔历史名城，马耳他")
+[下载1080](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "瓦莱塔历史名城，马耳他")
+[下载UHD](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg&rf=LaDigue_UHD.jpg "瓦莱塔历史名城，马耳他")
