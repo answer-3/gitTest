@@ -68,3 +68,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1024x768.jpg&rf=LaDigue_1024x768.jpg "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国")
 [下载1080](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国")
 [下载UHD](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg&rf=LaDigue_UHD.jpg "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国")
+
+
+---
+### 2026 12月 6：童话般的全景
+#### 俯瞰多瑙河的渔人堡，布达佩斯，匈牙利（© ZoltanGabor/Getty Images）
+![童话般的全景](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_800x480.jpg&rf=LaDigue_800x480.jpg "童话般的全景")
+渔人堡高踞多瑙河畔，坐落于历史悠久的布达城堡区。从这里可以饱览布达佩斯的风光；该区是联合国教科文组织世界遗产的一部分。这座中世纪风格的建筑建于1895年至1902年，为纪念匈牙利建国一千周年而修建。它的七座塔楼象征着与公元895年匈牙利建国有关的马扎尔部落首领。在今天的图片中，渔人堡宛如童话世界里的石塔隔着蜿蜒的多瑙河，遥望醒目的匈牙利国会大厦。暮色中的布达佩斯沐浴在绚丽的晚霞下，呈现出梦幻般的电影画面。
+
+渔人堡城墙下藏着圣米迦勒礼拜堂，这座隐秘圣所的部分墙体可追溯至中世纪。
+
+[下载480](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_800x480.jpg&rf=LaDigue_800x480.jpg "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利")
+[下载720](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1024x768.jpg&rf=LaDigue_1024x768.jpg "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利")
+[下载1080](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利")
+[下载UHD](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg&rf=LaDigue_UHD.jpg "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利")
