@@ -96,3 +96,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1024x768.jpg&rf=LaDigue_1024x768.jpg "喀纳斯冬日雪景，新疆，中国")
 [下载1080](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "喀纳斯冬日雪景，新疆，中国")
 [下载UHD](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg&rf=LaDigue_UHD.jpg "喀纳斯冬日雪景，新疆，中国")
+
+
+---
+### 2026 12月 8：北极光之舞
+#### 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰（© Roberto Moiola/Getty Images）
+![北极光之舞](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_800x480.jpg&rf=LaDigue_800x480.jpg "北极光之舞")
+在北极圈以北，芬兰拉普兰漫长的冬夜为绚丽的北极光提供了一片漆黑的天幕。带电的太阳粒子撞击地球高层大气中的气体，便形成了这场夜空奇观。在这一地区，一年中大约有200个夜晚可以观赏到北极光。这里白雪覆盖的常青树林中，还生长着这个季节最为人熟悉的象征之一：圣诞树。在今天的图片中，莱维一棵覆满白雪的常青树上方，明亮的绿色光带掠过夜空，宛如雪景球中的冬日世界。
+
+在芬兰拉普兰，从统计数据来看，北极光活动在秋季和春季最活跃，尤其是在春分和秋分前后。
+
+[下载480](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_800x480.jpg&rf=LaDigue_800x480.jpg "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰")
+[下载720](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1024x768.jpg&rf=LaDigue_1024x768.jpg "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰")
+[下载1080](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰")
+[下载UHD](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg&rf=LaDigue_UHD.jpg "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰")
