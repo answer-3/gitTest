@@ -110,3 +110,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1024x768.jpg&rf=LaDigue_1024x768.jpg "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰")
 [下载1080](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰")
 [下载UHD](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg&rf=LaDigue_UHD.jpg "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰")
+
+
+---
+### 2026 12月 9：历史的金色光芒
+#### 阿波罗神庙，锡德古城，安塔利亚，土耳其（© ozgurdonmaz/Getty Images）
+![历史的金色光芒](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_800x480.jpg&rf=LaDigue_800x480.jpg "历史的金色光芒")
+在土耳其安塔利亚的地中海沿岸，古老的阿波罗神庙已矗立近2000年。神庙曾是希腊—罗马时期锡德古城的一部分，如今留存的石柱与遗迹，依然令人想起塑造了这座港口城市的古代文明。这座罗马神庙建于公元150年左右，供奉音乐、和谐与光明之神阿波罗，至今仍是当地著名的历史景点之一。在今天的图片中，历经数个世纪的石头在金色灯光和暮色中的蓝色天空下熠熠生辉，让过去与现在在充满氛围感的画面中相遇。
+
+在锡德古城的阿波罗神庙附近，锡德古城博物馆设于一座古浴场内，陈列着在城中及周边地区发掘的雕塑。
+
+[下载480](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_800x480.jpg&rf=LaDigue_800x480.jpg "阿波罗神庙，锡德古城，安塔利亚，土耳其")
+[下载720](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1024x768.jpg&rf=LaDigue_1024x768.jpg "阿波罗神庙，锡德古城，安塔利亚，土耳其")
+[下载1080](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "阿波罗神庙，锡德古城，安塔利亚，土耳其")
+[下载UHD](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg&rf=LaDigue_UHD.jpg "阿波罗神庙，锡德古城，安塔利亚，土耳其")
