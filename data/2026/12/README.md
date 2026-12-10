@@ -124,3 +124,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1024x768.jpg&rf=LaDigue_1024x768.jpg "阿波罗神庙，锡德古城，安塔利亚，土耳其")
 [下载1080](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "阿波罗神庙，锡德古城，安塔利亚，土耳其")
 [下载UHD](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg&rf=LaDigue_UHD.jpg "阿波罗神庙，锡德古城，安塔利亚，土耳其")
+
+
+---
+### 2026 12月 10：荒野的呼吸
+#### 黎明时分的黇鹿，柴郡，英格兰（© Ben Hall/Nature Picture Library）
+![荒野的呼吸](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_800x480.jpg&rf=LaDigue_800x480.jpg "荒野的呼吸")
+在英格兰西北部的树林间，今天图片中的一只黇鹿缓缓现身。金色阳光穿过树木，映出它呼出的白气，让清晨的漫步化作迷人的景象。黇鹿身形优雅，鹿角独具特色，很容易辨认；成年雄鹿的鹿角会长得宽大而扁平。它们的毛色各异，既有常见的带斑点栗色，也有深色甚至近乎白色。几个世纪以来，黇鹿一直在林野间自由活动，在英国的林地、草原和公园中都很常见。
+
+黇鹿并非英国原生物种：罗马人将它们引入英国，诺曼征服之前它们又被重新引入。
+
+[下载480](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_800x480.jpg&rf=LaDigue_800x480.jpg "黎明时分的黇鹿，柴郡，英格兰")
+[下载720](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1024x768.jpg&rf=LaDigue_1024x768.jpg "黎明时分的黇鹿，柴郡，英格兰")
+[下载1080](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "黎明时分的黇鹿，柴郡，英格兰")
+[下载UHD](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg&rf=LaDigue_UHD.jpg "黎明时分的黇鹿，柴郡，英格兰")
