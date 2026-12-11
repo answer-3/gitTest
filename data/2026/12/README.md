@@ -138,3 +138,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1024x768.jpg&rf=LaDigue_1024x768.jpg "黎明时分的黇鹿，柴郡，英格兰")
 [下载1080](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "黎明时分的黇鹿，柴郡，英格兰")
 [下载UHD](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg&rf=LaDigue_UHD.jpg "黎明时分的黇鹿，柴郡，英格兰")
+
+
+---
+### 2026 12月 11：礼赞大自然的巨人
+#### 喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度（© anand purohit/Getty Images）
+![礼赞大自然的巨人](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_800x480.jpg&rf=LaDigue_800x480.jpg "礼赞大自然的巨人")
+欢迎来到喜马拉雅山脉。这里不仅坐落着世界上一些最高的山峰，还生活着逾5000万人。这条山脉绵延约1500英里，横跨五个国家；从山麓的热带气候区，到珠穆朗玛峰和乔戈里峰（K2）严酷而冰封的峰顶，气温变化极大。这片壮观的山脉也是多条大河与数千条冰川的源头。然而，随着气候变化，冰川不断消融，冰川湖也越来越不稳定，给山区居民带来了新的危险。
+
+联合国自2003年以来每年于12月11日纪念国际山岳日，以唤起人们对山区社区和生态系统的关注。
+
+[下载480](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_800x480.jpg&rf=LaDigue_800x480.jpg "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度")
+[下载720](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1024x768.jpg&rf=LaDigue_1024x768.jpg "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度")
+[下载1080](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度")
+[下载UHD](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg&rf=LaDigue_UHD.jpg "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度")
