@@ -152,3 +152,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1024x768.jpg&rf=LaDigue_1024x768.jpg "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度")
 [下载1080](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度")
 [下载UHD](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg&rf=LaDigue_UHD.jpg "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度")
+
+
+---
+### 2026 12月 12：礼赞节日宠儿
+#### 一品红植株（© egiadone/Getty Images）
+![礼赞节日宠儿](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_800x480.jpg&rf=LaDigue_800x480.jpg "礼赞节日宠儿")
+乍看之下，我们仿佛正凝视着一朵硕大红花的花心，但这株喜气洋洋的盆栽植物并非看上去那样。一品红的红色“花瓣”其实是一种特殊的叶片，叫作苞片，它们环绕着中央细小的花朵。
+
+阿兹特克人曾用一品红制作红色染料，也将其用作退烧药。
+
+[下载480](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_800x480.jpg&rf=LaDigue_800x480.jpg "一品红植株")
+[下载720](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1024x768.jpg&rf=LaDigue_1024x768.jpg "一品红植株")
+[下载1080](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "一品红植株")
+[下载UHD](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg&rf=LaDigue_UHD.jpg "一品红植株")
