@@ -166,3 +166,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1024x768.jpg&rf=LaDigue_1024x768.jpg "一品红植株")
 [下载1080](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "一品红植株")
 [下载UHD](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg&rf=LaDigue_UHD.jpg "一品红植株")
+
+
+---
+### 2026 12月 13：身形虽小，强健坚韧
+#### 夕阳下的冰岛马（© Jude Limage/Getty Images）
+![身形虽小，强健坚韧](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_800x480.jpg&rf=LaDigue_800x480.jpg "身形虽小，强健坚韧")
+冬天来临，这些冰岛马凭借短小却有力的步伐从容应对寒意。厚实的被毛和紧凑的体型，让它们在故乡经受住了数百年的强风与暴风雪。它们步履稳健，能穿越险峻地形：既能涉过冰川河流，也能驮着骑手走过冰岛的熔岩原和高地山谷。
+
+公元982年，冰岛禁止进口其他品种的马。
+
+[下载480](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_800x480.jpg&rf=LaDigue_800x480.jpg "夕阳下的冰岛马")
+[下载720](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1024x768.jpg&rf=LaDigue_1024x768.jpg "夕阳下的冰岛马")
+[下载1080](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "夕阳下的冰岛马")
+[下载UHD](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg&rf=LaDigue_UHD.jpg "夕阳下的冰岛马")
