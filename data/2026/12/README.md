@@ -180,3 +180,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1024x768.jpg&rf=LaDigue_1024x768.jpg "夕阳下的冰岛马")
 [下载1080](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "夕阳下的冰岛马")
 [下载UHD](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg&rf=LaDigue_UHD.jpg "夕阳下的冰岛马")
+
+
+---
+### 2026 12月 14：观鸟爱好者，集合！
+#### 暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国（© Marie Read/Minden Pictures）
+![观鸟爱好者，集合！](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_800x480.jpg&rf=LaDigue_800x480.jpg "观鸟爱好者，集合！")
+一只白腰朱顶雀落在桤木枝上寻找食物，为这幅冬日景象增添了一抹亮色。在北方食物匮乏的某些年份，这些体型小巧的冬季雀鸟会大群飞抵加拿大各地和美国北部。人们有时能在自家后院的喂鸟器旁看到它们；它们也是眼光敏锐的观鸟爱好者在今天开始的奥杜邦圣诞节鸟类统计中追踪的数百种鸟类之一。这项活动汇集了数千名志愿者，他们在12月14日至1月5日之间，选定所在地区指定的一天，记录自己看到或听到的每一种鸟。从美洲隼到斑尾鵟，数百种鸟类都会被纳入统计，帮助人们追踪鸟类种群数量和迁徙模式。
+
+白腰朱顶雀在北极地区筑巢；在种群数量激增或食物短缺引发的鸟类大量迁入年份，它们会成群抵达加拿大和美国北部。
+
+[下载480](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_800x480.jpg&rf=LaDigue_800x480.jpg "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国")
+[下载720](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1024x768.jpg&rf=LaDigue_1024x768.jpg "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国")
+[下载1080](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国")
+[下载UHD](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg&rf=LaDigue_UHD.jpg "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国")
