@@ -194,3 +194,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1024x768.jpg&rf=LaDigue_1024x768.jpg "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国")
 [下载1080](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国")
 [下载UHD](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg&rf=LaDigue_UHD.jpg "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国")
+
+
+---
+### 2026 12月 15：黑森林中的璀璨灯火
+#### 圣诞集市，拉芬纳峡谷，黑森林，德国（© Arnulf Hettrich/Getty Images）
+![黑森林中的璀璨灯火](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_800x480.jpg&rf=LaDigue_800x480.jpg "黑森林中的璀璨灯火")
+其他圣诞集市多设在商店和教堂环绕的城镇广场，而今天图片中的集市则坐落在德国西南部巴登-符腾堡州拉芬纳峡谷陡峭而林木葱郁的山坡间。这个小集市依偎在黑森林腹地一座高耸的铁路高架桥拱券下，商贩在此售卖木制玩具、布谷鸟钟和其他当地手工艺品。美食爱好者可以循着香气来到摆满黑森林特色美食的摊位，品尝暖心美食，再喝上一杯热红酒、热巧克力或苹果酒。夜幕降临后，拉芬纳桥的拱券亮起不同颜色的灯光，为这片节日景象增添光彩；火车尚未隆隆驶过头顶，汽笛声便已沿峡谷回荡，宣告它的到来。
+
+德国黑森林的拉文纳峡谷圣诞集市旁，是一座高40米、属于地狱谷铁路的铁路高架桥。
+
+[下载480](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_800x480.jpg&rf=LaDigue_800x480.jpg "圣诞集市，拉芬纳峡谷，黑森林，德国")
+[下载720](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1024x768.jpg&rf=LaDigue_1024x768.jpg "圣诞集市，拉芬纳峡谷，黑森林，德国")
+[下载1080](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "圣诞集市，拉芬纳峡谷，黑森林，德国")
+[下载UHD](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg&rf=LaDigue_UHD.jpg "圣诞集市，拉芬纳峡谷，黑森林，德国")
