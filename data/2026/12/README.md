@@ -208,3 +208,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1024x768.jpg&rf=LaDigue_1024x768.jpg "圣诞集市，拉芬纳峡谷，黑森林，德国")
 [下载1080](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "圣诞集市，拉芬纳峡谷，黑森林，德国")
 [下载UHD](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg&rf=LaDigue_UHD.jpg "圣诞集市，拉芬纳峡谷，黑森林，德国")
+
+
+---
+### 2026 12月 16：白雪与山辉
+#### 日出时的云杉林与群山，波克卢卡，斯洛文尼亚（© 24K-Production/Alamy）
+![白雪与山辉](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_800x480.jpg&rf=LaDigue_800x480.jpg "白雪与山辉")
+在阿尔卑斯山脉的东南端，特里格拉夫山海拔高达9396英尺，是斯洛文尼亚的最高峰。在这个将徒步和登山视为自身传统组成部分的国家，登上这座国家象征性的山峰是一项成人礼般的历练。图片中的特里格拉夫山地高耸于波克卢卡广袤的云杉林之上；波克卢卡是一片横跨朱利安阿尔卑斯山脉这一地区的高原。斯洛文尼亚超过一半的国土被森林覆盖。
+
+在波克柳卡高原，戈雷列克泥炭沼泽步道长约1公里，设有五处信息点，并在湿地段铺设木质栈道。
+
+[下载480](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_800x480.jpg&rf=LaDigue_800x480.jpg "日出时的云杉林与群山，波克卢卡，斯洛文尼亚")
+[下载720](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1024x768.jpg&rf=LaDigue_1024x768.jpg "日出时的云杉林与群山，波克卢卡，斯洛文尼亚")
+[下载1080](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "日出时的云杉林与群山，波克卢卡，斯洛文尼亚")
+[下载UHD](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg&rf=LaDigue_UHD.jpg "日出时的云杉林与群山，波克卢卡，斯洛文尼亚")
