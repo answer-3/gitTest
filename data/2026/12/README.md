@@ -222,3 +222,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1024x768.jpg&rf=LaDigue_1024x768.jpg "日出时的云杉林与群山，波克卢卡，斯洛文尼亚")
 [下载1080](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "日出时的云杉林与群山，波克卢卡，斯洛文尼亚")
 [下载UHD](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg&rf=LaDigue_UHD.jpg "日出时的云杉林与群山，波克卢卡，斯洛文尼亚")
+
+
+---
+### 2026 12月 17：沿途皆是风景
+#### 第一只见川桥梁，福岛县，日本（© iStock/Getty Images Plus）
+![沿途皆是风景](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_800x480.jpg&rf=LaDigue_800x480.jpg "沿途皆是风景")
+欢迎来到日本降雪最多的地区之一。在这里，这列小火车载着乘客穿越84英里崎岖的山地风光。只见线穿过福岛县一些最偏远的乡村地区，随后进入毗邻的新潟；两地都位于日本最大的岛屿本州岛上。
+
+2011年7月的暴雨导致只见线部分路段停运；2022年10月1日，该线恢复全线运行。
+
+[下载480](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_800x480.jpg&rf=LaDigue_800x480.jpg "第一只见川桥梁，福岛县，日本")
+[下载720](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1024x768.jpg&rf=LaDigue_1024x768.jpg "第一只见川桥梁，福岛县，日本")
+[下载1080](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "第一只见川桥梁，福岛县，日本")
+[下载UHD](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg&rf=LaDigue_UHD.jpg "第一只见川桥梁，福岛县，日本")
