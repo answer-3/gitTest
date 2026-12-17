@@ -236,3 +236,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1024x768.jpg&rf=LaDigue_1024x768.jpg "第一只见川桥梁，福岛县，日本")
 [下载1080](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "第一只见川桥梁，福岛县，日本")
 [下载UHD](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg&rf=LaDigue_UHD.jpg "第一只见川桥梁，福岛县，日本")
+
+
+---
+### 2026 12月 18：灵感闪耀的光芒
+#### 韦内雷港，拉斯佩齐亚，意大利（© Sean Pavone/Getty Images）
+![灵感闪耀的光芒](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_800x480.jpg&rf=LaDigue_800x480.jpg "灵感闪耀的光芒")
+今天的图片中，坐落于意大利西北部海岸的韦内雷港，一排排色彩缤纷的滨水建筑在节日灯光下熠熠生辉。圣彼得教堂俯瞰利古里亚海，历史悠久的多里亚城堡则守望着村镇；停泊成排船只的港湾中，村镇的倒影随波闪烁。韦内雷港位于诗人湾边缘，这片海湾因长久以来从这段如画海岸线汲取灵感的作家和艺术家而得名。几个世纪以来，这座海滨村镇的风貌深受地中海影响，融自然之美与海岸文化于一体。到了12月，节日季又为这片海岸增添了几分光彩。
+
+韦内雷港与附近的五渔村同属一处联合国教科文组织世界遗产文化景观，于1997年列入《世界遗产名录》。
+
+[下载480](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_800x480.jpg&rf=LaDigue_800x480.jpg "韦内雷港，拉斯佩齐亚，意大利")
+[下载720](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1024x768.jpg&rf=LaDigue_1024x768.jpg "韦内雷港，拉斯佩齐亚，意大利")
+[下载1080](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "韦内雷港，拉斯佩齐亚，意大利")
+[下载UHD](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg&rf=LaDigue_UHD.jpg "韦内雷港，拉斯佩齐亚，意大利")
