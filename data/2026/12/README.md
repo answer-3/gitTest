@@ -264,3 +264,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1024x768.jpg&rf=LaDigue_1024x768.jpg "两只正在爬树的大熊猫，四川省，中国")
 [下载1080](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "两只正在爬树的大熊猫，四川省，中国")
 [下载UHD](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg&rf=LaDigue_UHD.jpg "两只正在爬树的大熊猫，四川省，中国")
+
+
+---
+### 2026 12月 20：温暖极夜
+#### 哈姆诺伊上空的北极光，挪威（© Piotr Krzeslak/Shutterstock）
+![温暖极夜](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_800x480.jpg&rf=LaDigue_800x480.jpg "温暖极夜")
+绿色光带在挪威罗弗敦群岛上空舞动，照亮了白雪覆盖的群峰与深色海水之间的渔村哈姆诺伊（Hamnøy）。在今天的图片中，传统渔民小屋点亮了海岸线，映照出当地数百年来由渔业传统塑造的生活方式。冬至前后，群岛会迎来极夜，太阳连续数周停留在地平线以下。虽然夜空中可能出现北极光，但柔和的暮光也会持续数小时，为大地染上蓝色、粉色、橙色和紫色。在陡峭的山峦与绚丽的极光之下，这座渔村体现了罗弗敦群岛居民与大海之间绵延至今的深厚联系。
+
+极光的绿色光芒来自地球高层大气中的氧；来自太空的带电粒子使氧受激发光。
+
+[下载480](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_800x480.jpg&rf=LaDigue_800x480.jpg "哈姆诺伊上空的北极光，挪威")
+[下载720](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1024x768.jpg&rf=LaDigue_1024x768.jpg "哈姆诺伊上空的北极光，挪威")
+[下载1080](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "哈姆诺伊上空的北极光，挪威")
+[下载UHD](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg&rf=LaDigue_UHD.jpg "哈姆诺伊上空的北极光，挪威")
