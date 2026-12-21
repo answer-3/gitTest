@@ -292,3 +292,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1024x768.jpg&rf=LaDigue_1024x768.jpg "梦莲湖，班夫国家公园，加拿大")
 [下载1080](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "梦莲湖，班夫国家公园，加拿大")
 [下载UHD](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg&rf=LaDigue_UHD.jpg "梦莲湖，班夫国家公园，加拿大")
+
+
+---
+### 2026 12月 22：最长之夜的金色光芒
+#### 七孔桥，昆明湖，颐和园，北京，中国（© bingdian/Getty Images）
+![最长之夜的金色光芒](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_800x480.jpg&rf=LaDigue_800x480.jpg "最长之夜的金色光芒")
+北京颐和园的十七孔桥建于清朝的1750年，连接热门旅游景点南湖岛与昆明湖东岸，桥上有17个由灰绿色花岗岩雕砌而成的桥孔。这座长150米的桥上，数百根汉白玉栏柱饰有石狮。有些石狮仿佛正在巡逻，另一些似乎在玩捉迷藏，但它们都是为驱邪而建造的守护象征。十七孔桥以冬季日落时的“金光穿洞”景象闻名，这一景象在11月至次年1月可见，冬至前后是最佳观赏期。夕阳与桥身连成一线，金色阳光穿过桥孔，形成了今天图片中所见的璀璨景象。
+
+北京颐和园内坐落着十七孔桥；颐和园于1998年被列入联合国教科文组织《世界遗产名录》。
+
+[下载480](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_800x480.jpg&rf=LaDigue_800x480.jpg "七孔桥，昆明湖，颐和园，北京，中国")
+[下载720](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1024x768.jpg&rf=LaDigue_1024x768.jpg "七孔桥，昆明湖，颐和园，北京，中国")
+[下载1080](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "七孔桥，昆明湖，颐和园，北京，中国")
+[下载UHD](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg&rf=LaDigue_UHD.jpg "七孔桥，昆明湖，颐和园，北京，中国")
