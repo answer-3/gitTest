@@ -320,3 +320,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1024x768.jpg&rf=LaDigue_1024x768.jpg "穹顶餐厅，爱丁堡，苏格兰")
 [下载1080](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "穹顶餐厅，爱丁堡，苏格兰")
 [下载UHD](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg&rf=LaDigue_UHD.jpg "穹顶餐厅，爱丁堡，苏格兰")
+
+
+---
+### 2026 12月 24：圣诞节前夜
+#### 圣诞集市上的雪花球，萨尔茨堡，奥地利（© George Pachantouris/Getty Images）
+![圣诞节前夜](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_800x480.jpg&rf=LaDigue_800x480.jpg "圣诞节前夜")
+对许多家庭而言，平安夜离不开一年一度的传统：享用经典佳肴、聆听熟悉的音乐和观看电影、交换礼物，或讲述故事。在奥地利的圣诞集市上，节日摊位摆满了装饰品、美食和今天图片中这样的雪花球，延续着传统的气息，也年复一年地留住了一丝节日的魔力。在这里的微型节日场景中，圣诞老人正把小礼物和糖果装进长袜。这一传统曾在克莱门特·克拉克·摩尔1823年的诗作《圣尼古拉的造访》中得到著名描写。距离圣诞节的早晨只剩几个小时，你仍有时间挂起自己的长袜，留下些饼干和牛奶，并戴上睡帽，准备今夜的冬日好眠。毕竟，圣诞老人正在赶来的路上。
+
+萨尔茨堡的圣诞集市传统可追溯至15世纪末在大教堂广场举办的“坦德尔集市”（Tandlmarkt）。
+
+[下载480](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_800x480.jpg&rf=LaDigue_800x480.jpg "圣诞集市上的雪花球，萨尔茨堡，奥地利")
+[下载720](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1024x768.jpg&rf=LaDigue_1024x768.jpg "圣诞集市上的雪花球，萨尔茨堡，奥地利")
+[下载1080](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "圣诞集市上的雪花球，萨尔茨堡，奥地利")
+[下载UHD](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg&rf=LaDigue_UHD.jpg "圣诞集市上的雪花球，萨尔茨堡，奥地利")
