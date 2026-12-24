@@ -334,3 +334,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1024x768.jpg&rf=LaDigue_1024x768.jpg "圣诞集市上的雪花球，萨尔茨堡，奥地利")
 [下载1080](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "圣诞集市上的雪花球，萨尔茨堡，奥地利")
 [下载UHD](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg&rf=LaDigue_UHD.jpg "圣诞集市上的雪花球，萨尔茨堡，奥地利")
+
+
+---
+### 2026 12月 25：节日快乐！
+#### 冬日里的驯鹿，拉普兰大区，芬兰（© Oliver Borchert/Shutterstock）
+![节日快乐！](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_800x480.jpg&rf=LaDigue_800x480.jpg "节日快乐！")
+这只小驯鹿从芬兰拉普兰大区的树林里探出头来，走在结冰的地面上也毫不费力。
+
+驯鹿是鹿科中唯一雌雄通常都长角的动物，不过成年雌鹿的角比成年雄鹿的小。
+
+[下载480](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_800x480.jpg&rf=LaDigue_800x480.jpg "冬日里的驯鹿，拉普兰大区，芬兰")
+[下载720](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1024x768.jpg&rf=LaDigue_1024x768.jpg "冬日里的驯鹿，拉普兰大区，芬兰")
+[下载1080](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "冬日里的驯鹿，拉普兰大区，芬兰")
+[下载UHD](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg&rf=LaDigue_UHD.jpg "冬日里的驯鹿，拉普兰大区，芬兰")
