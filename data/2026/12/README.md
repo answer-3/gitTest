@@ -362,3 +362,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1024x768.jpg&rf=LaDigue_1024x768.jpg "峰区国家公园，德比郡，英格兰")
 [下载1080](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "峰区国家公园，德比郡，英格兰")
 [下载UHD](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg&rf=LaDigue_UHD.jpg "峰区国家公园，德比郡，英格兰")
+
+
+---
+### 2026 12月 27：冰山诞生的地方
+#### 北极光，伊卢利萨特上空，格陵兰岛（© nevereverro/Getty Images）
+![冰山诞生的地方](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_800x480.jpg&rf=LaDigue_800x480.jpg "冰山诞生的地方")
+这幅北极地区的夜景拍摄于格陵兰岛西岸的伊卢利萨特。这座小城有约5000名居民，雪橇犬的数量也差不多。这里看似宁静，却是观看世界上最富变化、最壮观的自然景象之一的绝佳地点。小城坐落在伊卢利萨特冰湾边上。冰湾宛如一条巨大的冰河，一座座巨型冰山从世界上最活跃的冰川之一崩离后，沿着冰湾漂向大海。有些冰山大得能在湾里卡上好几年，高高耸立在过往船只上方，有时还会猛然翻转。近距离看去，场面蔚为壮观。而这一切，就发生在北极光下静静入睡的小城家门口。
+
+2004年，伊卢利萨特冰湾成为格陵兰岛首个被列入联合国教科文组织《世界遗产名录》的地点。
+
+[下载480](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_800x480.jpg&rf=LaDigue_800x480.jpg "北极光，伊卢利萨特上空，格陵兰岛")
+[下载720](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1024x768.jpg&rf=LaDigue_1024x768.jpg "北极光，伊卢利萨特上空，格陵兰岛")
+[下载1080](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "北极光，伊卢利萨特上空，格陵兰岛")
+[下载UHD](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg&rf=LaDigue_UHD.jpg "北极光，伊卢利萨特上空，格陵兰岛")
