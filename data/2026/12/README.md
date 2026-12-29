@@ -404,3 +404,17 @@
 [下载720](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1024x768.jpg&rf=LaDigue_1024x768.jpg "巧克力山，薄荷岛，菲律宾")
 [下载1080](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "巧克力山，薄荷岛，菲律宾")
 [下载UHD](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&rf=LaDigue_UHD.jpg "巧克力山，薄荷岛，菲律宾")
+
+
+---
+### 2026 12月 30：云端堡垒
+#### 卡拉肖堡，阿布鲁佐大区，意大利（© Robert Harding/Adobe Stock）
+![云端堡垒](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_800x480.jpg&rf=LaDigue_800x480.jpg "云端堡垒")
+暮色降临亚平宁山脉，一座中世纪小村依偎在意大利海拔最高的堡垒之一脚下。1703年，一场破坏性极强的地震重创了卡拉肖堡和卡拉肖古村，如今两处大多已废弃。不过，徒步者和游客仍会跋涉前来探访这处位于拉奎拉省、海拔约4790英尺的古迹。堡垒最初可能是公元1000年前后建起的一座瞭望塔。此后几个世纪，随着周边聚落发展，塔楼逐步加固为堡垒。不过，既然没有入侵者需要抵御，堡垒更可能是用来守护牧羊人驱赶羊群往返高山牧场与平原的路线。地震后，村民搬到了山坡更低处，留下逐渐坍塌的中世纪建筑。堡垒和部分建筑已得到一定程度的加固，其余虽已残破，却仍显庄重。
+
+米歇尔·菲佛和鲁特格尔·哈尔主演的奇幻电影《鹰狼传奇》的部分场景在卡拉肖堡取景。
+
+[下载480](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_800x480.jpg&rf=LaDigue_800x480.jpg "卡拉肖堡，阿布鲁佐大区，意大利")
+[下载720](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1024x768.jpg&rf=LaDigue_1024x768.jpg "卡拉肖堡，阿布鲁佐大区，意大利")
+[下载1080](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "卡拉肖堡，阿布鲁佐大区，意大利")
+[下载UHD](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&rf=LaDigue_UHD.jpg "卡拉肖堡，阿布鲁佐大区，意大利")
